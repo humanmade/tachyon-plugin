@@ -848,7 +848,7 @@ class Tachyon {
 	public static function validate_image_url( $url ) {
 		$parsed_url = @parse_url( $url );
 
-		if ( ! $parsed_url ) {
+		if ( ! isset( $parsed_url['path'] ) ) {
 			return false;
 		}
 

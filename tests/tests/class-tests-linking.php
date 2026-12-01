@@ -168,6 +168,13 @@ class Tests_Linking extends WP_UnitTestCase {
 					'http://tachy.on/u/tachyon.jpg?resize=150%2C150',
 				],
 			],
+			// An image can link to a homepage with no URL path.
+			'pathless image link' => [
+				'tachyon',
+				'<p><a href="https://example.org"><img class="alignnone size-thumbnail wp-image-%%ID%%" src="%%BASE_URL%%/tachyon-150x150.jpg" alt="" width="150" height="150" /></a></p>',
+				'https://example.org',
+				'http://tachy.on/u/tachyon.jpg?resize=150%2C150',
+			],
 			// Block editor linked thumbnail.
 			[
 				'tachyon',
